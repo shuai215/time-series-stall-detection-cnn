@@ -1,0 +1,30 @@
+# Teacher-provided: do not upload
+data/
+ADL_assignment.pdf
+student_task2_ADL.pdf
+check.py
+
+# Personal information
+SS_864.pdf
+SS_864.zip
+
+# Root model file (tracked version is in model/)
+/SS_864.keras
+
+# Large files
+*.mp4
+
+# Original source files (refactored into src/)
+first_type.py
+cv_f1.py
+data_loading.py
+evaluation.py
+adl.drawio (3).pdf
+讲述.docx
+apstudenttask.zip
+
+# Generated
+my_model.keras
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
